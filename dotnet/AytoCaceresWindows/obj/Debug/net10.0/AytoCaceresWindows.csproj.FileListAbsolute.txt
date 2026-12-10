@@ -1,0 +1,14 @@
+/home/bender/Descargas/paginas_amarillas_aytocaceres/dotnet/AytoCaceresWindows/obj/Debug/net10.0/AytoCaceresWindows.GeneratedMSBuildEditorConfig.editorconfig
+/home/bender/Descargas/paginas_amarillas_aytocaceres/dotnet/AytoCaceresWindows/obj/Debug/net10.0/AytoCaceresWindows.AssemblyInfoInputs.cache
+/home/bender/Descargas/paginas_amarillas_aytocaceres/dotnet/AytoCaceresWindows/obj/Debug/net10.0/AytoCaceresWindows.AssemblyInfo.cs
+/home/bender/Descargas/paginas_amarillas_aytocaceres/dotnet/AytoCaceresWindows/obj/Debug/net10.0/AytoCaceresWindows.csproj.CoreCompileInputs.cache
+/home/bender/Descargas/paginas_amarillas_aytocaceres/dotnet/AytoCaceresWindows/bin/Debug/net10.0/AytoCaceresWindows
+/home/bender/Descargas/paginas_amarillas_aytocaceres/dotnet/AytoCaceresWindows/bin/Debug/net10.0/AytoCaceresWindows.deps.json
+/home/bender/Descargas/paginas_amarillas_aytocaceres/dotnet/AytoCaceresWindows/bin/Debug/net10.0/AytoCaceresWindows.runtimeconfig.json
+/home/bender/Descargas/paginas_amarillas_aytocaceres/dotnet/AytoCaceresWindows/bin/Debug/net10.0/AytoCaceresWindows.dll
+/home/bender/Descargas/paginas_amarillas_aytocaceres/dotnet/AytoCaceresWindows/bin/Debug/net10.0/AytoCaceresWindows.pdb
+/home/bender/Descargas/paginas_amarillas_aytocaceres/dotnet/AytoCaceresWindows/obj/Debug/net10.0/AytoCaceresWindows.dll
+/home/bender/Descargas/paginas_amarillas_aytocaceres/dotnet/AytoCaceresWindows/obj/Debug/net10.0/refint/AytoCaceresWindows.dll
+/home/bender/Descargas/paginas_amarillas_aytocaceres/dotnet/AytoCaceresWindows/obj/Debug/net10.0/AytoCaceresWindows.pdb
+/home/bender/Descargas/paginas_amarillas_aytocaceres/dotnet/AytoCaceresWindows/obj/Debug/net10.0/AytoCaceresWindows.genruntimeconfig.cache
+/home/bender/Descargas/paginas_amarillas_aytocaceres/dotnet/AytoCaceresWindows/obj/Debug/net10.0/ref/AytoCaceresWindows.dll
